@@ -26,6 +26,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0006-zigzag-conversion](https://github.com/Satyam93186/leetcode-solutions/tree/main/0006-zigzag-conversion/) | Medium |
 | [0038-count-and-say](https://github.com/Satyam93186/leetcode-solutions/tree/main/0038-count-and-say/) | Medium |
 | [0065-valid-number](https://github.com/Satyam93186/leetcode-solutions/tree/main/0065-valid-number/) | Hard |
 | [0071-simplify-path](https://github.com/Satyam93186/leetcode-solutions/tree/main/0071-simplify-path/) | Medium |
